@@ -5,12 +5,12 @@
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
 
 <p align="center">
-  <img src="./img/estoque-1.png" width="800">
+  <img src="./img/controleDeEstoque(1).png" width="800">
 </p>
 
 <p align="center">
-  <img src="./img/estoque-2.png" width="390">
-  <img src="./img/estoque-3.png" width="390">
+  <img src="./img/controleDeEstoque(2).png" width="390">
+  <img src="./img/controleDeEstoque(3).png" width="390">
 </p>
 
 ---
